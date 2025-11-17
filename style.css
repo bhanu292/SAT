@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(#4CAF50, #2196f3);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    text-align: center;
+    color: whitesmoke;
+}
+
+.title {
+    font-size: 32px;
+    margin-bottom: 40px;
+    font-weight: bolder;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.box-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.box {
+    width: 200px;
+    height: 180px;
+    background: white;
+    color: #333;
+    border-radius: 12px;
+    padding: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.box h2 {
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.box p {
+    font-size: 14px;
+    color: #666;
+}
+
+.teacher-box {
+    border-top: 5px solid#FF9800;
+}
+
+.student-box {
+    border-top: 5px solid#03A9F4;
+}
+
+@media(max-width:600px) {
+    .box {
+        width: 90%;
+    }
+}
